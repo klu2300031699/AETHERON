@@ -1,0 +1,253 @@
+/* Terms and Conditions Page - Professional Clean Design */
+
+.terms-page {
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.terms-hero {
+  background: linear-gradient(135deg, #f7fafc 0%, #e6f2ff 100%);
+  padding: 10rem 0 4rem;
+  text-align: center;
+}
+
+.terms-main-title {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0 0 1.5rem 0;
+  letter-spacing: -0.02em;
+}
+
+.terms-intro-text {
+  font-size: 1.1rem;
+  color: #4a5568;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Content Section */
+.terms-content {
+  padding: 4rem 0 6rem;
+}
+
+.terms-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Main Content */
+.terms-main {
+  background: #ffffff;
+}
+
+.terms-section {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.terms-section:last-child {
+  border-bottom: none;
+}
+
+.terms-section h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0 0 1.25rem 0;
+  letter-spacing: -0.01em;
+}
+
+.terms-section p {
+  font-size: 1rem;
+  color: #4a5568;
+  line-height: 1.8;
+  margin: 0 0 1rem 0;
+}
+
+.terms-section p:last-child {
+  margin-bottom: 0;
+}
+
+.terms-section ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.terms-section li {
+  font-size: 1rem;
+  color: #4a5568;
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+}
+
+.contact-info {
+  background: #f7fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  border-left: 4px solid #f59e0b;
+}
+
+.contact-info p {
+  margin: 0.5rem 0;
+}
+
+.contact-info strong {
+  color: #1a202c;
+  font-weight: 600;
+}
+
+.last-updated {
+  font-size: 0.95rem;
+  color: #718096;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.last-updated strong {
+  color: #f59e0b;
+}
+
+/* Sidebar */
+.terms-sidebar {
+  position: relative;
+}
+
+.sidebar-sticky {
+  position: sticky;
+  top: 120px;
+  background: linear-gradient(135deg, #fef3e2 0%, #f9f5ff 100%);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-sticky h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0 0 1.5rem 0;
+  background: linear-gradient(90deg, #8b5cf6 0%, #c4b5fd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sidebar-content {
+  max-height: calc(100vh - 240px);
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.sidebar-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #f59e0b 0%, #8b5cf6 100%);
+  border-radius: 4px;
+}
+
+.sidebar-content p {
+  font-size: 0.95rem;
+  color: #4a5568;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+  padding-left: 1rem;
+  border-left: 3px solid #f59e0b;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+.sidebar-content p:nth-child(even) {
+  border-left-color: #8b5cf6;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .terms-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .sidebar-sticky {
+    position: static;
+  }
+
+  .sidebar-content {
+    max-height: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .terms-hero {
+    padding: 8rem 0 3rem;
+  }
+
+  .terms-main-title {
+    font-size: 2.25rem;
+  }
+
+  .terms-intro-text {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+
+  .terms-content {
+    padding: 3rem 0 4rem;
+  }
+
+  .terms-layout {
+    padding: 0 1rem;
+  }
+
+  .terms-section h2 {
+    font-size: 1.25rem;
+  }
+
+  .sidebar-sticky {
+    padding: 1.5rem;
+  }
+
+  .sidebar-sticky h3 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-main-title {
+    font-size: 1.875rem;
+  }
+
+  .terms-intro-text {
+    font-size: 0.95rem;
+  }
+
+  .terms-section h2 {
+    font-size: 1.125rem;
+  }
+
+  .terms-section p,
+  .terms-section li {
+    font-size: 0.95rem;
+  }
+
+  .sidebar-content p {
+    font-size: 0.9rem;
+  }
+}

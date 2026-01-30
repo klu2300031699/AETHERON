@@ -1,0 +1,419 @@
+/* ChatWidget.css */
+:root {
+    --tt-violet-start: #a78bfa;
+    --tt-violet-end: #8b5cf6;
+    --tt-orange-start: #f59e0b;
+    --tt-orange-end: #f97316;
+    --tt-text-color: #1a202c;
+    --tt-bg-color: #ffffff;
+    --tt-gray: #718096;
+    --tt-light-gray: #f7fafc;
+}
+
+.tt-chat-widget-container {
+    font-family: 'Inter', sans-serif;
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+/* Floating Action Button (Launcher) */
+.tt-chat-launcher {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--tt-violet-start), var(--tt-violet-end));
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s;
+}
+
+.tt-chat-launcher:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.6);
+    background: linear-gradient(135deg, var(--tt-orange-start), var(--tt-orange-end));
+}
+
+.tt-chat-launcher svg {
+    width: 32px;
+    height: 32px;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.tt-chat-launcher .close-icon {
+    transform: rotate(90deg);
+}
+
+.tt-chat-launcher.open .chat-icon {
+    display: none;
+}
+
+.tt-chat-launcher:not(.open) .close-icon {
+    display: none;
+}
+
+/* Chat Window */
+.tt-chat-window {
+    width: 360px;
+    height: 600px;
+    max-height: calc(100vh - 100px);
+    background: var(--tt-bg-color);
+    border-radius: 20px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    animation: slideUp 0.3s ease-out;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header */
+.tt-chat-header {
+    background: linear-gradient(135deg, var(--tt-violet-start), var(--tt-violet-end));
+    padding: 1.5rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    position: relative;
+}
+
+.tt-bot-avatar {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tt-chat-header-info h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.tt-chat-header-info p {
+    margin: 0;
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+/* Header Icon Buttons */
+.tt-header-icon-btn {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    opacity: 0.8;
+    font-size: 0.85rem;
+    padding: 4px 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.tt-header-icon-btn:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Close Button (Restored) */
+.tt-header-close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+.tt-header-close-btn:hover {
+    opacity: 1;
+}
+
+/* Settings Panel and Header Actions removed */
+
+
+/* Body */
+.tt-chat-body {
+    flex: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: var(--tt-light-gray);
+}
+
+/* Message Styles */
+.tt-message {
+    max-width: 100%;
+    padding: 1rem 1.2rem;
+    border-radius: 18px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    animation: fadeIn 0.3s;
+    word-wrap: break-word;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tt-message.bot {
+    background: white;
+    color: var(--tt-text-color);
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.tt-message.user {
+    background: linear-gradient(135deg, var(--tt-violet-start), var(--tt-violet-end));
+    color: white;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+}
+
+/* Message Wrapper */
+.tt-message-wrapper {
+    display: flex;
+    flex-direction: column;
+    max-width: 80%;
+    gap: 0.5rem;
+}
+
+.tt-message-wrapper.user {
+    align-self: flex-end;
+    align-items: flex-end;
+}
+
+.tt-message-wrapper.bot {
+    align-self: flex-start;
+    align-items: flex-start;
+}
+
+/* Typing Indicator */
+.tt-message.typing {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    padding: 1rem;
+    width: fit-content;
+}
+
+.tt-message.typing span {
+    width: 6px;
+    height: 6px;
+    background: var(--tt-gray);
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.tt-message.typing span:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.tt-message.typing span:nth-child(2) {
+    animation-delay: -0.16s;
+}
+
+@keyframes bounce {
+
+    0%,
+    80%,
+    100% {
+        transform: scale(0);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+}
+
+/* Course Cards */
+.tt-cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 100%;
+}
+
+.tt-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: transform 0.2s;
+}
+
+.tt-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(139, 92, 246, 0.15);
+    border-color: var(--tt-violet-end);
+}
+
+.tt-card h4 {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--tt-text-color);
+}
+
+.tt-card p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--tt-gray);
+    line-height: 1.4;
+}
+
+.tt-card-price {
+    font-weight: 700;
+    color: var(--tt-orange-end);
+    font-size: 0.9rem;
+}
+
+.tt-card a {
+    display: inline-block;
+    text-align: center;
+    margin-top: 0.5rem;
+    background: var(--tt-light-gray);
+    color: var(--tt-violet-end);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    transition: background 0.2s;
+}
+
+.tt-card a:hover {
+    background: #f3f0ff;
+}
+
+/* Quick Actions */
+.tt-quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    align-items: flex-start;
+}
+
+.tt-action-btn {
+    background: white;
+    border: 1px solid var(--tt-violet-end);
+    color: var(--tt-violet-end);
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    align-self: flex-start;
+}
+
+.tt-action-btn:hover {
+    background: linear-gradient(135deg, var(--tt-violet-start), var(--tt-violet-end));
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+}
+
+/* Footer / Input */
+.tt-chat-footer {
+    padding: 1rem;
+    background: white;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tt-chat-input {
+    flex: 1;
+    padding: 0.8rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 25px;
+    outline: none;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.tt-chat-input:focus {
+    border-color: var(--tt-violet-end);
+}
+
+.tt-send-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: transparent;
+    border: none;
+    color: var(--tt-violet-end);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.tt-send-btn:hover {
+    background: #f3f0ff;
+    transform: scale(1.1);
+}
+
+.tt-branding {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--tt-gray);
+    margin-bottom: 0.5rem;
+}
+
+.tt-branding span {
+    font-weight: 700;
+    background: linear-gradient(90deg, var(--tt-violet-start), var(--tt-violet-end));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

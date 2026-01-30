@@ -1,0 +1,219 @@
+/* Course Detail Edit Modal Styles - Highly Specific to Avoid Conflicts */
+.admin-course-detail-edit-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  animation: adminCourseDetailFadeIn 0.2s ease-out;
+  backdrop-filter: blur(4px);
+}
+
+@keyframes adminCourseDetailFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.admin-course-detail-edit-modal-content {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  animation: adminCourseDetailSlideUp 0.3s ease-out;
+}
+
+@keyframes adminCourseDetailSlideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.admin-course-detail-edit-modal-header {
+  padding: 1.75rem 2rem;
+  border-bottom: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #f7fafc 0%, #ffffff 100%);
+}
+
+.admin-course-detail-edit-modal-header h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+.admin-course-detail-edit-close-btn {
+  background: transparent;
+  border: none;
+  font-size: 2.5rem;
+  color: #718096;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  line-height: 1;
+}
+
+.admin-course-detail-edit-close-btn:hover {
+  background: #f7fafc;
+  color: #1a202c;
+}
+
+.admin-course-detail-edit-modal-body {
+  padding: 2rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.admin-course-detail-edit-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.admin-course-detail-edit-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.admin-course-detail-full-width {
+  grid-column: 1 / -1;
+}
+
+.admin-course-detail-edit-form-group label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a202c;
+}
+
+.admin-course-detail-edit-input,
+.admin-course-detail-edit-select,
+.admin-course-detail-edit-textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #1a202c;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.admin-course-detail-edit-input:focus,
+.admin-course-detail-edit-select:focus,
+.admin-course-detail-edit-textarea:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.12), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.admin-course-detail-edit-textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.admin-course-detail-edit-modal-footer {
+  padding: 1.5rem 2rem;
+  border-top: 2px solid #e2e8f0;
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  background: #f7fafc;
+}
+
+.admin-course-detail-cancel-btn,
+.admin-course-detail-save-btn {
+  padding: 0.85rem 2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.admin-course-detail-cancel-btn {
+  background: #ffffff;
+  color: #1a202c;
+  border: 2px solid #e2e8f0;
+}
+
+.admin-course-detail-cancel-btn:hover {
+  background: #f7fafc;
+  border-color: #cbd5e0;
+  transform: translateY(-1px);
+}
+
+.admin-course-detail-save-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+}
+
+.admin-course-detail-save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+@media (max-width: 768px) {
+  .admin-course-detail-edit-modal-content {
+    width: 95%;
+    max-height: 95vh;
+  }
+  
+  .admin-course-detail-edit-form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .admin-course-detail-edit-modal-header {
+    padding: 1.25rem 1.5rem;
+  }
+  
+  .admin-course-detail-edit-modal-header h2 {
+    font-size: 1.5rem;
+  }
+  
+  .admin-course-detail-edit-modal-body {
+    padding: 1.5rem;
+  }
+  
+  .admin-course-detail-edit-modal-footer {
+    padding: 1.25rem 1.5rem;
+    flex-direction: column-reverse;
+  }
+  
+  .admin-course-detail-cancel-btn,
+  .admin-course-detail-save-btn {
+    width: 100%;
+  }
+}

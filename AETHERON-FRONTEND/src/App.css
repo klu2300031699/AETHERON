@@ -1,0 +1,17 @@
+.app {
+  min-height: 100vh;
+  background-color: #2d3748;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+}

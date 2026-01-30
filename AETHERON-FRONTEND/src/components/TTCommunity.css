@@ -1,0 +1,877 @@
+/* File Card Styles for PDF/Image Uploads */
+.ttcomm-file-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px 0 rgba(80, 112, 255, 0.10), 0 1.5px 4px 0 rgba(80, 112, 255, 0.08);
+  padding: 18px 22px;
+  margin: 8px 0;
+  min-width: 260px;
+  max-width: 350px;
+  transition: box-shadow 0.2s;
+  border: 1.5px solid #e0e7ef;
+}
+.ttcomm-file-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(80, 112, 255, 0.18), 0 2px 8px 0 rgba(80, 112, 255, 0.12);
+}
+.ttcomm-file-card-icon {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  border-radius: 12px;
+  margin-right: 18px;
+  overflow: hidden;
+}
+.ttcomm-file-card-image {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #f3f4f6;
+}
+.ttcomm-file-card-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ttcomm-file-card-name {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #22223b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+.ttcomm-file-card-type {
+  font-size: 0.95rem;
+  color: #6366f1;
+  font-weight: 500;
+}
+.ttcomm-file-card-download {
+  margin-top: 6px;
+  background: linear-gradient(90deg, #6366f1 0%, #764ba2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 16px;
+  font-size: 0.98rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.18s;
+  box-shadow: 0 1px 4px 0 rgba(80, 112, 255, 0.10);
+}
+.ttcomm-file-card-download:hover {
+  background: linear-gradient(90deg, #764ba2 0%, #6366f1 100%);
+}
+/* TT Community Chat - Professional Design */
+
+.ttcomm-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hero Section */
+.ttcomm-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 120px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ttcomm-hero-small {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 0 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ttcomm-hero::before,
+.ttcomm-hero-small::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.ttcomm-hero .container,
+.ttcomm-hero-small .container {
+  position: relative;
+  z-index: 1;
+}
+
+.ttcomm-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.ttcomm-hero-title-small {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.ttcomm-highlight {
+  color: #fbbf24;
+  display: inline-block;
+  position: relative;
+}
+
+.ttcomm-hero-subtitle {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.95);
+  text-align: center;
+  font-weight: 300;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+/* Content Area */
+.ttcomm-content {
+  flex: 1;
+  padding: 80px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Empty State */
+.ttcomm-empty-state {
+  text-align: center;
+  max-width: 500px;
+  padding: 60px 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.ttcomm-empty-icon {
+  width: 100px;
+  height: 100px;
+  color: #667eea;
+  margin: 0 auto 30px;
+  stroke-width: 1.5;
+}
+
+.ttcomm-empty-state h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 15px;
+}
+
+.ttcomm-empty-state p {
+  font-size: 1.1rem;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.ttcomm-cta-btn {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ttcomm-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(249, 115, 22, 0.3);
+}
+
+.ttcomm-loader {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Chat Container */
+.ttcomm-chat-container {
+  flex: 1;
+  display: flex;
+  height: calc(100vh - 180px);
+  max-width: 1400px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Sidebar */
+.ttcomm-sidebar {
+  width: 320px;
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ttcomm-sidebar-header {
+  padding: 25px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ttcomm-sidebar-header h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.ttcomm-badge {
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ttcomm-course-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.ttcomm-course-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.ttcomm-course-item:hover {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  transform: translateX(5px);
+}
+
+.ttcomm-course-item.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.ttcomm-course-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.ttcomm-course-item.active .ttcomm-course-icon {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ttcomm-course-icon svg {
+  width: 24px;
+  height: 24px;
+  color: white;
+}
+
+.ttcomm-course-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.ttcomm-course-info h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #1a202c;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ttcomm-course-item.active .ttcomm-course-info h4 {
+  color: white;
+}
+
+.ttcomm-course-info p {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ttcomm-course-item.active .ttcomm-course-info p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Chat Main Area */
+.ttcomm-chat-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+
+.ttcomm-chat-header {
+  padding: 20px 30px;
+  border-bottom: 1px solid #e2e8f0;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+}
+
+.ttcomm-chat-header-info h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 5px 0;
+}
+
+.ttcomm-chat-header-info p {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Messages Area */
+.ttcomm-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px;
+  background: linear-gradient(180deg, #ffffff 0%, #fafbfc 100%);
+}
+
+.ttcomm-no-messages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #94a3b8;
+}
+
+.ttcomm-no-messages svg {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+  stroke-width: 1.5;
+}
+
+.ttcomm-no-messages p {
+  font-size: 1.1rem;
+  color: #64748b;
+}
+
+/* Message */
+.ttcomm-message {
+  display: flex;
+  margin-bottom: 20px;
+  animation: messageSlideIn 0.3s ease-out;
+}
+
+@keyframes messageSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ttcomm-message.own {
+  flex-direction: row-reverse;
+}
+
+.ttcomm-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.ttcomm-message.own .ttcomm-avatar {
+  margin-right: 0;
+  margin-left: 12px;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+}
+
+.ttcomm-avatar-spacer {
+  width: 40px;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.ttcomm-message-content {
+  max-width: 60%;
+  display: flex;
+  flex-direction: column;
+}
+
+.ttcomm-message.own .ttcomm-message-content {
+  align-items: flex-end;
+}
+
+.ttcomm-message-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 5px;
+  padding: 0 15px;
+}
+
+.ttcomm-message-bubble {
+  background: white;
+  padding: 12px 18px;
+  border-radius: 18px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.ttcomm-message.own .ttcomm-message-bubble {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.ttcomm-message-bubble p {
+  margin: 0;
+  line-height: 1.5;
+  word-wrap: break-word;
+  color: #1a202c;
+}
+
+.ttcomm-message.own .ttcomm-message-bubble p {
+  color: white;
+}
+
+.ttcomm-message-time {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-top: 6px;
+}
+
+.ttcomm-message.own .ttcomm-message-time {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.ttcomm-message-file {
+  margin-top: 10px;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ttcomm-message-file svg {
+  width: 24px;
+  height: 24px;
+  opacity: 0.7;
+}
+
+/* File Message Styles */
+.ttcomm-file-message {
+  width: 100%;
+}
+
+.ttcomm-file-label {
+  margin: 0 0 10px 0;
+  font-size: 0.9rem;
+  color: inherit;
+}
+
+.ttcomm-file-preview {
+  margin-top: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ttcomm-image-preview {
+  max-width: 100%;
+  max-height: 300px;
+  width: auto;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.ttcomm-image-preview:hover {
+  transform: scale(1.02);
+}
+
+.ttcomm-file-download {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.ttcomm-message.own .ttcomm-file-download {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.ttcomm-file-download:hover {
+  background: rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.ttcomm-message.own .ttcomm-file-download:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.ttcomm-file-download svg {
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
+.ttcomm-file-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.ttcomm-file-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ttcomm-file-size {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* Input Area */
+.ttcomm-input-area {
+  display: flex;
+  align-items: center;
+  padding: 20px 30px;
+  border-top: 1px solid #e2e8f0;
+  background: white;
+  gap: 12px;
+}
+
+.ttcomm-attach-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  border: none;
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ttcomm-attach-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.ttcomm-attach-btn svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 2;
+}
+
+.ttcomm-message-input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.ttcomm-message-input:focus {
+  border-color: #667eea;
+  background: #f8fafc;
+}
+
+.ttcomm-send-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ttcomm-send-btn:hover:not(:disabled) {
+  transform: scale(1.1);
+  box-shadow: 0 5px 20px rgba(249, 115, 22, 0.4);
+}
+
+.ttcomm-send-btn:disabled {
+  background: #e2e8f0;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.ttcomm-send-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Scrollbar */
+.ttcomm-course-list::-webkit-scrollbar,
+.ttcomm-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ttcomm-course-list::-webkit-scrollbar-track,
+.ttcomm-messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ttcomm-course-list::-webkit-scrollbar-thumb,
+.ttcomm-messages::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.ttcomm-course-list::-webkit-scrollbar-thumb:hover,
+.ttcomm-messages::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ttcomm-chat-container {
+    margin: 20px;
+  }
+
+  .ttcomm-sidebar {
+    width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ttcomm-hero {
+    padding: 80px 0 60px;
+  }
+
+  .ttcomm-hero-title {
+    font-size: 2rem;
+  }
+
+  .ttcomm-hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .ttcomm-chat-container {
+    flex-direction: column;
+    height: calc(100vh - 140px);
+    margin: 15px;
+  }
+
+  .ttcomm-sidebar {
+    width: 100%;
+    max-height: 200px;
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .ttcomm-course-list {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 10px;
+  }
+
+  .ttcomm-course-item {
+    min-width: 200px;
+    margin-right: 10px;
+    margin-bottom: 0;
+  }
+
+  .ttcomm-message-content {
+    max-width: 85%;
+  }
+
+  .ttcomm-messages {
+    padding: 20px 15px;
+  }
+
+  .ttcomm-input-area {
+    padding: 15px;
+  }
+
+  .ttcomm-empty-state {
+    padding: 40px 30px;
+  }
+}
+
+/* Enhanced File Message Styles */
+.ttcomm-message-bubble.has-file {
+  transition: all 0.3s ease;
+}
+
+.ttcomm-message-bubble.has-file:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.ttcomm-message.own .ttcomm-message-bubble.has-file:hover {
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+}
+
+.ttcomm-file-message {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 250px;
+  max-width: 350px;
+}
+
+.ttcomm-file-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 12px;
+}
+
+.ttcomm-message.own .ttcomm-file-icon {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ttcomm-file-icon svg {
+  color: #667eea;
+}
+
+.ttcomm-message.own .ttcomm-file-icon svg {
+  color: white;
+}
+
+.ttcomm-file-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ttcomm-file-name-text {
+  font-weight: 600;
+  font-size: 0.95rem;
+  word-break: break-word;
+  margin: 0;
+}
+
+.ttcomm-file-type-text {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin: 0;
+}
+
+.ttcomm-download-hint {
+  display: flex;
+  align-items: center;
+  font-size: 0.8rem;
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.ttcomm-message.own .ttcomm-download-hint {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ttcomm-image-thumbnail {
+  margin-top: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.ttcomm-image-thumbnail img {
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  object-fit: cover;
+  display: block;
+}
